@@ -2,9 +2,19 @@
 
 # 구독지기 | 김건희의 프로젝트 기록
 
-**[포트폴리오 열기](https://gunheekim-0816.github.io/gudokjigi/)**　 /　 [시연 영상 1분 39초](https://gunheekim-0816.github.io/gudokjigi/#demo)　 /　 [발표 자료 14장](https://gunheekim-0816.github.io/gudokjigi/#presentation)　 /　 [PDF](gudokjigi.pdf)
+**[담당 코드](code/)**　 /　 **[원본 커밋 17건](code/HISTORY.md)**　 /　 **[포트폴리오 열기](https://gunheekim-0816.github.io/gudokjigi/)**　 /　 [시연 영상 1분 39초](https://gunheekim-0816.github.io/gudokjigi/#demo)　 /　 [발표 자료 14장](https://gunheekim-0816.github.io/gudokjigi/#presentation)　 /　 [PDF](gudokjigi.pdf)
 
 여러 서비스의 구독료와 결제일을 모아 보고, 이용 기록에 따라 다음 결제를 유지할지 판단하는 웹 서비스입니다. 웹프로그래밍 수업에서 두 사람이 **Next.js, TypeScript, PostgreSQL, AWS**로 개발했습니다.
+
+## 코드로 확인하는 세 가지 결정
+
+| 문제 | 구현 코드 | 검증 근거 |
+| --- | --- | --- |
+| 공식 요금이 올라도 기존 구독 금액은 유지해야 합니다. | [상품만 갱신하는 SQL](code/apply.sql#L31) | [요금 수집 검사](code/test_prices.py), [배포 설정 검사](code/check.py) |
+| 기록을 못 읽은 경우와 30일간 이용이 없는 경우를 구분해야 합니다. | [미사용 판단과 절감액](code/review.ts#L19) | [중복과 연간 결제 테스트](code/review.test.ts) |
+| 가계부에서 바꾼 내역이 결제 달력에도 보여야 합니다. | [계정별 변경 감지](code/use-manual.ts) | [수입 제외와 수정 테스트](code/manual.test.ts) |
+
+[원본 변경 줄 살펴보기](https://gunheekim-0816.github.io/gudokjigi/code/)　/　[테스트 109건 실행 방법](code/README.md)
 
 ## 내가 맡은 일
 
@@ -32,4 +42,4 @@
 
 [튜토리얼 화면](tutorial.jpg)　 /　 [가계부 화면](ledger.jpg)　 /　 [웹 시연 요약](demo.mp4)
 
-2026년 12월 16일 발표 기준입니다. 이 저장소에는 공개용 포트폴리오와 시연 자료가 들어 있습니다. 팀의 앱 소스와 운영 설정은 비공개로 유지합니다. 예시 데이터만 사용하며 메일 조회나 실제 결제가 발생하지 않습니다.
+2026년 12월 16일 발표 기준입니다. 개인 저장소의 커밋은 공개 작업 기록입니다. 팀에서 작업한 원래 날짜와 커밋 번호는 [이력 문서](code/HISTORY.md)에 정리했습니다. 제 담당 파일 30개만 발췌하고 팀 공통 소스와 실제 운영 설정은 비공개로 유지합니다. 예시 데이터만 사용하며 메일 조회나 실제 결제가 발생하지 않습니다.
