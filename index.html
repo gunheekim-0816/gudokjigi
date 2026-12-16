@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>구독지기 — 김건희 포트폴리오</title>
+<meta name="description" content="구독 관리 웹 서비스의 AWS 배포, 요금 자동 수집과 코드 검증을 맡은 김건희의 프로젝트 기록. 로그인 없이 시연 영상과 발표 자료를 볼 수 있습니다.">
+<meta property="og:title" content="구독지기 | 김건희 포트폴리오">
+<meta property="og:description" content="다음 결제 전에, <span>계속 쓸 구독만 골라보세요.</span> 2인 팀의 웹 프로젝트와 구현 이야기.">
+<meta property="og:image" content="https://gunheekim-0816.github.io/gudokjigi/cover.jpg">
+<meta name="theme-color" content="#fff8ea">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="gallery.js"></script>
+<script defer src="show.js"></script>
+</head>
+<body>
+<header id="top">
+ <div class="wrap bar">
+ <a href="#top" class="brand"><img src="mark.svg" alt="" width="35" height="34">구독지기</a>
+ <nav aria-label="본문"><a href="#roles">역할</a><a href="#review">코드 검증</a><a href="#demo">시연</a><a href="#presentation">발표 자료</a></nav>
+ <a href="https://github.com/gunheekim-0816/gudokjigi" class="git">GitHub ↗</a>
+ </div>
+</header>
+<main>
+<section class="cream">
+ <div class="wrap hero">
+  <div><p class="kicker">김건희 <i></i> 웹프로그래밍 2인 프로젝트</p>
+  <h1>구독<span>지기</span></h1>
+  <p class="lead">다음 결제 전에, <span>계속 쓸 구독만 골라보세요.</span></p>
+  <p class="description">여러 구독의 결제일과 월 지출을 한데 모으고, <br>이용 기록을 바탕으로 아낄 수 있는 금액을 보여줍니다.</p>
+  <div class="buttons"><a class="primary" href="#demo"><span aria-hidden="true">▶</span> 시연 보기 <small>1:39</small></a><a class="outline" href="#roles">내가 맡은 일 ↓</a></div></div>
+  <div class="art"><span aria-hidden="true">✦</span><img src="hero.webp" alt="영상, 음악, 쇼핑 구독을 한곳에서 확인하는 휴대폰" width="760" height="760"><span aria-hidden="true">✦</span></div>
+ </div>
+</section>
+<section id="roles" class="wrap block">
+ <p class="tag">01　역할 분담</p>
+ <h2>AWS 배포와 코드 검증을 맡았습니다.</h2>
+ <div class="duo">
+ <article class="me"><h3>김건희 <small>개인 기여</small></h3>
+ <dl><dt>서비스 배포</dt><dd>팀원 PC에서 운영하던 웹을 AWS로 이전하고, 배포 후 로그인과 구독 불러오기를 확인했습니다.</dd>
+ <dt>요금 수집</dt><dd>공식 페이지에서 요금을 읽고 검증하는 작업을 예약했습니다. 개인이 등록한 결제액은 그대로 유지했습니다.</dd>
+ <dt>교차 검증</dt><dd>팀원 코드를 별도 환경에서 실행해 오류를 재현하고, 수정 전후를 같은 조건으로 비교했습니다.</dd>
+ <dt>기능 확장</dt><dd>Google 로그인, 결제 알림, 이용 분석, 가계부와 결제 달력 연동, 기능별 연습을 맡았습니다.</dd></dl></article>
+ <article class="peer"><h3>팀원 <small>공동 프로젝트</small></h3>
+ <dl><dt>서비스 기반</dt><dd>사용자와 구독 데이터를 저장하는 DB를 구성하고, 이메일 로그인과 세션 처리를 구현했습니다.</dd>
+ <dt>구독 관리</dt><dd>구독 등록과 조회, 월별 결제액 계산, 대시보드와 결제 캘린더를 구현했습니다.</dd>
+ <dt>이용 확인</dt><dd>결제 전 이용 여부를 묻고 해지 방법을 안내한 뒤, 해지 기록에 따라 절감액을 계산했습니다.</dd>
+ <dt>첫 방문과 배포</dt><dd>첫 방문 안내와 튜토리얼을 만들고, PC에서 서비스를 실행하는 초기 배포 절차를 마련했습니다.</dd></dl></article>
+ </div>
+ <p class="note">두 사람이 기능 범위와 수정 여부를 결정했습니다. 구현과 검토에는 김건희가 Codex와 ChatGPT를, 팀원이 Claude Code를 활용했습니다.</p>
+</section>
+<section class="tint" id="review">
+ <div class="wrap block">
+ <p class="tag">02　코드 검증</p>
+ <h2>글꼴이 바뀌자 ‘넷플릭스’가 두 줄이 됐습니다.</h2>
+ <div class="case">
+ <div class="explain">
+ <p>웹 글꼴을 불러오지 못하면 한글의 실제 너비가 달라집니다. 제가 문제를 재현해 리뷰를 남겼고, 팀원이 날짜를 아래로 보내는 기준을 본문 너비 313px에서 326px로 조정했습니다.</p>
+ <p>수정본은 웹 글꼴을 끈 상태로 창 너비 14가지에서 다시 확인했습니다. 본문이 325px일 때와 326px일 때의 배치도 비교했습니다.</p>
+ </div>
+ <div class="sample" aria-label="검토 당시 화면 재구성">
+ <div class="samplehead">같은 너비에서의 변화 <small>재구성 예시</small></div>
+ <div class="example"><div><b>수정 전</b><div class="line"><strong>넷플릭<br>스</strong><span>12월 17일</span></div></div>
+ <span class="arrow" aria-hidden="true">→</span><div><b>수정 후</b><div class="fixed"><strong>넷플릭스</strong><span>12월 17일</span></div></div></div>
+ </div>
+ </div>
+ <div class="proof"><div><strong>8건</strong><b>배포 주소 재검증</b><p>주소에 불필요한 정보가 붙어도 통과하던 문제를 찾아 수정 후 거절 여부를 확인했습니다.</p></div>
+ <div><strong>오전 2시</strong><b>공식 요금 수집 예약</b><p>발표 기간 중 스포티파이 한국 요금을 확인하도록 설정했습니다. 디즈니+는 공지를 대조해 한 번 반영했습니다.</p></div>
+ <div><strong>2회 실행</strong><b>비교 이력 8건, 변경 0건</b><p>예약 작업과 별도로 AWS에서 수집기를 두 번 실행했습니다. 기존 구독 금액이 유지되는지도 확인했습니다.</p></div></div>
+ </div>
+</section>
+<section class="wrap block" id="try">
+ <p class="tag">03　직접 체험</p>
+ <div class="sim">
+ <div><h2>TV로 본 넷플릭스도<br>미사용일까요?</h2>
+ <p class="description">휴대폰 이용 시간만 보면 두 서비스 모두 30일간 0분입니다. 다른 기기에서 이용한 서비스를 표시해 보세요. 해지 후보에서 빠지고 예상 절감액이 달라집니다.</p>
+ <p class="note">시연용 데이터로 만든 계산 예시입니다. 계정 연결이나 실제 해지는 일어나지 않습니다.</p></div>
+ <div class="calculator"><div class="sum" aria-live="polite"><p id="cnt">해지 검토 2개</p><strong id="amount">월 20,100원</strong><span id="year">연 241,200원</span></div>
+ <fieldset><legend>다른 기기에서 사용했어요</legend>
+ <label><input type="checkbox" value="13500" id="net"> 넷플릭스 <b>13,500원</b></label>
+ <label><input type="checkbox" value="6600" id="music"> 스포티파이 <b>6,600원</b></label></fieldset>
+ <button class="reset" type="button">선택 초기화 ↺</button></div>
+ </div>
+</section>
+<section class="night" id="demo"><div class="wrap block">
+ <p class="tag">04　서비스 시연</p><h2>구독 불러오기부터 이용 분석까지</h2>
+ <p>실제 발표용 웹에서 예시 데이터를 사용해 녹화했습니다. 한국어 내레이션과 자막이 포함되어 있습니다.</p>
+ <div class="film"><video controls playsinline preload="metadata" poster="intro.jpg" src="demo.mp4" aria-label="구독지기 시연 하이라이트"></video>
+ <div class="segments" aria-label="영상 구간 선택">
+ <button data-at="0"><span>00:00</span> 구독지기 소개</button><button data-at="10.8"><span>00:11</span> 기능별 연습</button><button data-at="19.6"><span>00:20</span> 구독 불러오기</button><button data-at="49.1"><span>00:49</span> 예상 절감액 변화</button><button data-at="76.3"><span>01:16</span> 가계부</button><button data-at="83.5"><span>01:23</span> 예시 명세서</button>
+ </div></div>
+</div></section>
+<section class="wrap block" id="presentation">
+ <p class="tag">05　발표 자료</p>
+ <div class="heading"><h2>기획부터 배포까지, 14장으로 보기</h2><a href="gudokjigi.pdf" class="outline">PDF 열기 ↗</a></div>
+ <div class="viewer">
+ <button id="expand" aria-label="슬라이드 크게 보기"><img id="slide"  alt="구독지기 발표 표지" width="1600" height="900" loading="lazy"><span>확대 ↗</span></button>
+ <div class="controls"><button class="back" aria-label="이전 장">←</button><p id="page" aria-live="polite"></p><button class="next" aria-label="다음 장">→</button></div></div>
+ <nav class="jump" aria-label="발표 주제 선택"><button data-page="2">문제와 사용자</button><button data-page="5">구조와 역할</button><button data-page="7">에이전트 활용</button><button data-page="9">피드백 반영</button><button data-page="13">남은 과제</button></nav>
+ <p class="note">공개용으로 편집한 2026년 12월 16일 최종 발표입니다. <a href="https://www.kmcc.go.kr/download.do?fileSeq=72748#page=10" target="_blank" rel="noopener noreferrer">2장 조사 자료 ↗</a></p>
+ <dialog aria-label="발표 자료 크게 보기"><button id="close" aria-label="확대 닫기">닫기 ×</button><img id="big" alt=""><div class="controls"><button class="back" aria-label="이전 장">←</button><p id="bigPage"></p><button class="next" aria-label="다음 장">→</button></div></dialog>
+</section>
+</main>
+<footer><div class="bar wrap"><b>김건희　/　구독지기</b><a href="https://github.com/gunheekim-0816/gudokjigi">GitHub ↗</a><a href="#top">맨 위로 ↑</a></div></footer>
+</body></html>
