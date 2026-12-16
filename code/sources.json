@@ -1,0 +1,212 @@
+{
+  "apply.sql": {
+    "path": "deploy/ec2/catalog/apply.sql",
+    "commit": "7b0b7d48089a5879bbf199997d3a24ac38a6d432",
+    "git_blob": "a05f6a229dfe2319f62e8e73dc79a17e22e3465f",
+    "public_sha256": "fab4535162ff01dbd57b9f879c1e4d50e8ca2ae5c418952e9dadba81023fec52",
+    "adapted": false
+  },
+  "fetch.py": {
+    "path": "deploy/ec2/catalog/fetch.py",
+    "commit": "7b0b7d48089a5879bbf199997d3a24ac38a6d432",
+    "git_blob": "288b82ae4dce34e9e4ed9f2287973f80a7a8f5db",
+    "public_sha256": "62fe99141ea1ebedc35c087153566138d8af8ea4166221b583d603d30acaf1ed",
+    "adapted": false
+  },
+  "spotify.py": {
+    "path": "deploy/ec2/catalog/spotify.py",
+    "commit": "7b0b7d48089a5879bbf199997d3a24ac38a6d432",
+    "git_blob": "e2d32d19caabb651a0bb3646e198be20e47fc199",
+    "public_sha256": "c930e2478db530da14e562fe9c85b3064db56d229a9e7bafda465d8412c7ba4b",
+    "adapted": false
+  },
+  "test_prices.py": {
+    "path": "deploy/ec2/catalog/test_prices.py",
+    "commit": "7b0b7d48089a5879bbf199997d3a24ac38a6d432",
+    "git_blob": "e1ddaab91595156e4ace6ba07a068e9deec30d43",
+    "public_sha256": "51d268302b6a04c4c9b30e72dda481bc6d2624429e776e6059e5b6d3e0679a84",
+    "adapted": false
+  },
+  "gudokjigi-catalog.timer": {
+    "path": "deploy/ec2/catalog/gudokjigi-catalog.timer",
+    "commit": "7b0b7d48089a5879bbf199997d3a24ac38a6d432",
+    "git_blob": "4030d8247738687108e10ff8d799ec5b65165db5",
+    "public_sha256": "7086ff728327b04f242523aab1105d63da00be3d65dae36519e70caf86af7ccd",
+    "adapted": false
+  },
+  "scope.json": {
+    "path": "deploy/ec2/catalog/scope.json",
+    "commit": "7b0b7d48089a5879bbf199997d3a24ac38a6d432",
+    "git_blob": "d07528461249ae78e3c3e86e84ae656f1e301331",
+    "public_sha256": "95dd82d78eab483a580c73b28211fccdc0f05a5d788f00f5d0efe757e2225f10",
+    "adapted": false
+  },
+  "check.py": {
+    "path": "deploy/presentation/check.py",
+    "commit": "202c0abb72ee1b61458d4400df5d4e3f86055927",
+    "git_blob": "d6622bdda86521ef03b1fc5cc25c5e4d3a51db81",
+    "public_sha256": "4ece68d660f185674291ec8aa115b24e63733dd5dd20b0cf204c6134f857f962",
+    "adapted": true
+  },
+  "firebase.json": {
+    "path": "deploy/presentation/firebase.json",
+    "commit": "202c0abb72ee1b61458d4400df5d4e3f86055927",
+    "git_blob": "39578b0e92c676b52662bb46a0ac1ec036c82615",
+    "public_sha256": "27c5050c6d0aa72c7f818d7497246f7c7a0e481e74b0decf120cf397f2b41e09",
+    "adapted": true
+  },
+  "cloudfront.example.json": {
+    "path": "deploy/presentation/cloudfront.example.json",
+    "commit": "202c0abb72ee1b61458d4400df5d4e3f86055927",
+    "git_blob": "d5226fc91994f58adb354b30c4ae3384780e9ac3",
+    "public_sha256": "449d259d439a722258d389dff42cc6e811f01c4a7c8782203659732e5cd9cc6f",
+    "adapted": false
+  },
+  "notify.ts": {
+    "path": "web/src/lib/notify.ts",
+    "commit": "94740fa6573995f7d664cdb154c1ff0c7adec547",
+    "git_blob": "9e2c54d6bd45a4b1dcb447d50e72ee644df5dd9e",
+    "public_sha256": "2e2da537554f819c7a63a8d6929a19a24aa9b3e8c8bc562f74d404bb431e9745",
+    "adapted": false
+  },
+  "notify.test.ts": {
+    "path": "web/src/lib/notify.test.ts",
+    "commit": "94740fa6573995f7d664cdb154c1ff0c7adec547",
+    "git_blob": "cbaac181ab4e8797f08d071a1b6a68fe29ac9e20",
+    "public_sha256": "ec2facedd6a3d5b09b83b6a73823b136ccbbb3f5b2e75eccdeb20a17ece1b384",
+    "adapted": false
+  },
+  "nav-order.ts": {
+    "path": "web/src/lib/nav-order.ts",
+    "commit": "c9cc1cdcc8e79f3865b36d55a9e90155e51f122e",
+    "git_blob": "f3053ec860dccc030c4337380181124d8d19131a",
+    "public_sha256": "d105b05d9a6133e05fe546a855d918d5b06964614db195250a483fb9bf1dc18e",
+    "adapted": false
+  },
+  "nav-order.test.ts": {
+    "path": "web/src/lib/nav-order.test.ts",
+    "commit": "c9cc1cdcc8e79f3865b36d55a9e90155e51f122e",
+    "git_blob": "31b6d8371bb78ef13d55b17e25f55f5f5e603c5a",
+    "public_sha256": "741694972dba9086adae830bc75dbaa4922a121b1d6f29a23ca3c7eb94274532",
+    "adapted": false
+  },
+  "netflix.ts": {
+    "path": "web/src/lib/usage/netflix.ts",
+    "commit": "832b4e8ecf079eee3ea83a0498197139eb04a08f",
+    "git_blob": "4174c506cedf22cefb251b4d2423d5554acd883c",
+    "public_sha256": "4fa85d6351c67ea22ba1f4b1fa37035ced39bbd483d3d756deee80a1f065bf4e",
+    "adapted": false
+  },
+  "netflix.test.ts": {
+    "path": "web/src/lib/usage/netflix.test.ts",
+    "commit": "832b4e8ecf079eee3ea83a0498197139eb04a08f",
+    "git_blob": "30c5822687a1d02b8c16325e77f9405a8d0810b1",
+    "public_sha256": "1459bad816f44e9d4c798bb23bc3d33bb7805c360dd00c8aa0e9325d6af35fcd",
+    "adapted": false
+  },
+  "review.ts": {
+    "path": "web/src/lib/usage/review.ts",
+    "commit": "832b4e8ecf079eee3ea83a0498197139eb04a08f",
+    "git_blob": "74c69ec465933f11846705294db6bf8e43fa825f",
+    "public_sha256": "e4ef3ef9d03b13a5fbdadaa6237c7d9edb7125f1e5bf17f63f1463f9e3a69b40",
+    "adapted": false
+  },
+  "review.test.ts": {
+    "path": "web/src/lib/usage/review.test.ts",
+    "commit": "832b4e8ecf079eee3ea83a0498197139eb04a08f",
+    "git_blob": "240e0b904e558e1dd3cd6ec61acbcdf3f6302a97",
+    "public_sha256": "0ac9d4fd4179c2660a55d7e059729d527500573017e49145e95bf67d8aefce5d",
+    "adapted": false
+  },
+  "statement.ts": {
+    "path": "web/src/lib/ledger/statement.ts",
+    "commit": "74f4487f92caceb7aa5e7a9a3ea4926c2278b0ab",
+    "git_blob": "c4847553ad0041ab446b8081187489a01a3482f5",
+    "public_sha256": "d0c2c0aad47660eb0c07130aa1ac2014e3040c69a9f79f5c79293b4ab5461899",
+    "adapted": false
+  },
+  "statement.test.ts": {
+    "path": "web/src/lib/ledger/statement.test.ts",
+    "commit": "74f4487f92caceb7aa5e7a9a3ea4926c2278b0ab",
+    "git_blob": "fdbba53eed5cf51dc9e0c6e06732167df49a6b05",
+    "public_sha256": "47dd73e9e3e162dfab7922cda48ae791a6e6859069eafed8b2b917786d98b69b",
+    "adapted": false
+  },
+  "manual.ts": {
+    "path": "web/src/lib/ledger/manual.ts",
+    "commit": "6fec8c3ca704b0c8c56727e59406791a61342bd1",
+    "git_blob": "f5c7088182fc05ef1cca1f45f6b7078f5b0baa5e",
+    "public_sha256": "9fa7a0e3171c7bc268742c16543e9a2c76d0fe70341658f1f3e134ceffe7d33c",
+    "adapted": false
+  },
+  "manual.test.ts": {
+    "path": "web/src/lib/ledger/manual.test.ts",
+    "commit": "6fec8c3ca704b0c8c56727e59406791a61342bd1",
+    "git_blob": "0d3fb54efedcd5729751deb02c4a9cac89560995",
+    "public_sha256": "330a2bf3cc37d7d58a2c84a967eafb3036e6711fa0bcd402414a41944306bb18",
+    "adapted": false
+  },
+  "use-manual.ts": {
+    "path": "web/src/lib/ledger/use-manual.ts",
+    "commit": "6fec8c3ca704b0c8c56727e59406791a61342bd1",
+    "git_blob": "089a0b7ef97e3c48863b02349854ab1101124461",
+    "public_sha256": "9c26a26553bc4d1ffb4dc51da552116300a83cb042ada63fba05f05b56041a57",
+    "adapted": false
+  },
+  "diary.ts": {
+    "path": "web/src/lib/calendar/diary.ts",
+    "commit": "510990530e3432ed4ab19884696bc3294388e55a",
+    "git_blob": "7de88757f1b01fa0eb4b104c97bf48fed1482486",
+    "public_sha256": "a6d5c0aa96d831957e1482b4383c5c16a2baadc449927ce60e731e02a4ce4de6",
+    "adapted": false
+  },
+  "diary.test.ts": {
+    "path": "web/src/lib/calendar/diary.test.ts",
+    "commit": "510990530e3432ed4ab19884696bc3294388e55a",
+    "git_blob": "68d81f4023a064c53801b881fe1bc0d863c9a1e8",
+    "public_sha256": "40780c3d0ab5414f5c67d410334bb617eb8ed1eda28ad0cfe7009f87dbceeb7d",
+    "adapted": false
+  },
+  "google-attempts.ts": {
+    "path": "web/src/app/login/google-attempts.ts",
+    "commit": "941d6f39c378564b5837b7effb7b084fa5a48586",
+    "git_blob": "910ddda483ca53fce07c071f1274a0071e2e22cf",
+    "public_sha256": "2710bb295be15c94b8c4a3f5415ee26b426ca6d0216d8c27d3f76b8d13c4a1ba",
+    "adapted": false
+  },
+  "google-attempts.test.ts": {
+    "path": "web/src/app/login/google-attempts.test.ts",
+    "commit": "941d6f39c378564b5837b7effb7b084fa5a48586",
+    "git_blob": "9071ca3d487f14ec7ca257888de1ef394729c9c8",
+    "public_sha256": "f00f1d98a500b192eef22ea3e9816cd33dd3c7f14cd63bea8b73cbab6860b6df",
+    "adapted": false
+  },
+  "tutorial-lessons.ts": {
+    "path": "web/src/app/(app)/tutorial-lessons.ts",
+    "commit": "fbbc25e2d72a9e3acaf988c610fd874355cd68b4",
+    "git_blob": "80f13ad9081b359cf7c4181deea5a2fc5ebf9337",
+    "public_sha256": "4eb01d60b2012a397c5792282fab98b88275916dcad10d66464c132ed4da83e2",
+    "adapted": false
+  },
+  "weekly-toggle.tsx": {
+    "path": "web/src/app/(app)/settings/weekly-toggle.tsx",
+    "commit": "c88db40225a901493535e45e3f69549440e8832d",
+    "git_blob": "772fec68eed9d6c92bb77b5fc8b0d53aa7c92bfd",
+    "public_sha256": "32212d5c8f202bb22f7e3c9fb3ee6668d9d1baedb0f2edfeb6c63f128e87e0ac",
+    "adapted": false
+  },
+  "import-card.tsx": {
+    "path": "web/src/app/(app)/demo/import-card.tsx",
+    "commit": "6446e40ab20a5a60cfdc1eee9646abc0966c7552",
+    "git_blob": "ce9377374b3a492a69b02e39eec7b0e2eaa52c7b",
+    "public_sha256": "33f0206256ec8650744b9f22e4722c770a722524b46454a4d3310a9f31b5a306",
+    "adapted": false
+  },
+  "theme-toggle.tsx": {
+    "path": "web/src/app/theme-toggle.tsx",
+    "commit": "fbbc25e2d72a9e3acaf988c610fd874355cd68b4",
+    "git_blob": "f0e800287d801be866ac3d9bd0985cd5dc236632",
+    "public_sha256": "a72aed84425d1d1d7e1b671fd76e93b216ddb2a54936ea709e3a0445e1702065",
+    "adapted": false
+  }
+}

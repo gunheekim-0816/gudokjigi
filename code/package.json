@@ -1,0 +1,7 @@
+{
+  "name": "gudokjigi-portfolio-checks",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "test": "vitest run --no-cache" },
+  "devDependencies": { "vitest": "4.1.12" }
+}

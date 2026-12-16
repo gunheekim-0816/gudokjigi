@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "site": "presentation-example",
+    "public": "public",
+    "ignore": ["**/.*", "**/node_modules/**"],
+    "redirects": [
+      {
+        "source": "/",
+        "destination": "https://distribution.example.invalid/",
+        "type": 302
+      }
+    ]
+  }
+}
